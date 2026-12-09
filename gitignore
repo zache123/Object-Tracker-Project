@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+
+# Editor
+.vscode/
+.DS_Store
+
+# Datasets (download them instead of committing)
+datasets/
+data/
+
+# Model weights and training output (too large for git)
+*.pt
+*.onnx
+runs/
+wandb/
+outputs/
+
+# Video files (keep short demo GIFs in assets/ instead)
+*.mp4
+*.avi
+*.mov
+
+# Secrets
+.env
